@@ -23,7 +23,7 @@ or "FIX:" stuck at the exact spot in the code where it was fixed.
 The code should describe what it DOES today, not its history of bugs.
 
     Loading (single file):
-        local SatUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/s4tr1x/SatUI/refs/heads/main/SatUI.lua"))()
+        local SatUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/dev-satria/S4T-HUB-TEST/refs/heads/main/SatUI.lua.txt"))()
 
     -- ── BASIC USAGE ───────────────────────────────────────────
     local Window = SatUI:CreateWindow({
